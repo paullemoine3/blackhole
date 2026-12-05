@@ -12,17 +12,17 @@
       },
       "homepage": "https://github.com/uBlockOrigin/uBOL-home",
       "category": "blocking",
-      "version": "2026.1127.1828",
+      "version": "2026.1204.2038",
       "platforms": {
         "macos": {
-          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1127.1828/uBOLite_2026.1127.1828.chromium.zip",
-          "sha256": "bb9a7ef1babbd981259ef59bd12015462edc32161e6caf05b3c35b42a33108ff",
-          "size": 9198103
+          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1204.2038/uBOLite_2026.1204.2038.chromium.zip",
+          "sha256": "d50802f5ebbcd4b3a7d346f1e062e000db2bcf0557d9a314594383419d6038d4",
+          "size": 9231726
         },
         "windows": {
-          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1127.1828/uBOLite_2026.1127.1828.chromium.zip",
-          "sha256": "bb9a7ef1babbd981259ef59bd12015462edc32161e6caf05b3c35b42a33108ff",
-          "size": 9198103
+          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1204.2038/uBOLite_2026.1204.2038.chromium.zip",
+          "sha256": "d50802f5ebbcd4b3a7d346f1e062e000db2bcf0557d9a314594383419d6038d4",
+          "size": 9231726
         }
       },
       "permissions": [
@@ -54,17 +54,17 @@
       },
       "homepage": "https://github.com/darkreader/darkreader",
       "category": "appearance",
-      "version": "4.9.135",
+      "version": "4.9.136",
       "platforms": {
         "macos": {
-          "url": "https://github.com/darkreader/darkreader/releases/download/v4.9.135/darkreader-chrome-mv3.zip",
-          "sha256": "6c59ba11f9733f6f1ba42e79113e2bf764c41f9d50103b527af736f55fbccf47",
-          "size": 850821
+          "url": "https://github.com/darkreader/darkreader/releases/download/v4.9.136/darkreader-chrome-mv3.zip",
+          "sha256": "4e4727b8a61f0ba54d218753963b94ccec703d3a920d1c9aba6fc3e36d767869",
+          "size": 852826
         },
         "windows": {
-          "url": "https://github.com/darkreader/darkreader/releases/download/v4.9.135/darkreader-chrome-mv3.zip",
-          "sha256": "6c59ba11f9733f6f1ba42e79113e2bf764c41f9d50103b527af736f55fbccf47",
-          "size": 850821
+          "url": "https://github.com/darkreader/darkreader/releases/download/v4.9.136/darkreader-chrome-mv3.zip",
+          "sha256": "4e4727b8a61f0ba54d218753963b94ccec703d3a920d1c9aba6fc3e36d767869",
+          "size": 852826
         }
       },
       "permissions": [
@@ -170,17 +170,17 @@
       },
       "homepage": "https://github.com/ghostery/ghostery-extension",
       "category": "blocking",
-      "version": "10.6.14",
+      "version": "10.6.16",
       "platforms": {
         "macos": {
-          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.14/ghostery-chromium-10.6.14.zip",
-          "sha256": "544ec5c2aed77dc684dbaf30adee66b1a6b73089d1c9c3ba4c65e4ff15a953e5",
-          "size": 8303274
+          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.16/ghostery-chromium-10.6.16.zip",
+          "sha256": "b5576ef4bf6973e618808841febdd106e264e66264432c142aec7f6da6e41d7a",
+          "size": 8344763
         },
         "windows": {
-          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.14/ghostery-chromium-10.6.14.zip",
-          "sha256": "544ec5c2aed77dc684dbaf30adee66b1a6b73089d1c9c3ba4c65e4ff15a953e5",
-          "size": 8303274
+          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.16/ghostery-chromium-10.6.16.zip",
+          "sha256": "b5576ef4bf6973e618808841febdd106e264e66264432c142aec7f6da6e41d7a",
+          "size": 8344763
         }
       },
       "permissions": [
