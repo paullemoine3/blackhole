@@ -12,17 +12,17 @@
       },
       "homepage": "https://github.com/uBlockOrigin/uBOL-home",
       "category": "blocking",
-      "version": "2026.1210.1510",
+      "version": "2026.1218.1630",
       "platforms": {
         "macos": {
-          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1210.1510/uBOLite_2026.1210.1510.chromium.zip",
-          "sha256": "6e2ed87cd6b6eb7570105260a705dd365a7ce082f7087bc52997b530b5d1f13c",
-          "size": 9403514
+          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1218.1630/uBOLite_2026.1218.1630.chromium.zip",
+          "sha256": "2d2e82a714af645f79a7701dc145f4a0bbf75f966df007bc3830b123f62b14c7",
+          "size": 9421172
         },
         "windows": {
-          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1210.1510/uBOLite_2026.1210.1510.chromium.zip",
-          "sha256": "6e2ed87cd6b6eb7570105260a705dd365a7ce082f7087bc52997b530b5d1f13c",
-          "size": 9403514
+          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1218.1630/uBOLite_2026.1218.1630.chromium.zip",
+          "sha256": "2d2e82a714af645f79a7701dc145f4a0bbf75f966df007bc3830b123f62b14c7",
+          "size": 9421172
         }
       },
       "permissions": [
@@ -170,17 +170,17 @@
       },
       "homepage": "https://github.com/ghostery/ghostery-extension",
       "category": "blocking",
-      "version": "10.6.17",
+      "version": "10.6.18",
       "platforms": {
         "macos": {
-          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.17/ghostery-chromium-10.6.17.zip",
-          "sha256": "6cf73588ac8aabf8c0992be28bfb65e4563a2d1db34e4efa8dc67b7def5468c7",
-          "size": 8416785
+          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.18/ghostery-chromium-10.6.18.zip",
+          "sha256": "ddd2e91bdae2223b81a28e5b6fe4fb133ac5ff5d8dbd7984e6f2c794d9ce13a4",
+          "size": 8434050
         },
         "windows": {
-          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.17/ghostery-chromium-10.6.17.zip",
-          "sha256": "6cf73588ac8aabf8c0992be28bfb65e4563a2d1db34e4efa8dc67b7def5468c7",
-          "size": 8416785
+          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.18/ghostery-chromium-10.6.18.zip",
+          "sha256": "ddd2e91bdae2223b81a28e5b6fe4fb133ac5ff5d8dbd7984e6f2c794d9ce13a4",
+          "size": 8434050
         }
       },
       "permissions": [
