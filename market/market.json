@@ -12,17 +12,17 @@
       },
       "homepage": "https://github.com/uBlockOrigin/uBOL-home",
       "category": "blocking",
-      "version": "2026.1223.54",
+      "version": "2027.101.1756",
       "platforms": {
         "macos": {
-          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1223.54/uBOLite_2026.1223.54.chromium.zip",
-          "sha256": "23786d6edc047dbb0705bfa23b1abaea564e0569baa8868599f858c35450ebb5",
-          "size": 9424973
+          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2027.101.1756/uBOLite_2027.101.1756.chromium.zip",
+          "sha256": "4d51aaff3d269e9ce8f09ca95e3415c66541c72f7571c24f35cae739b03a5e49",
+          "size": 9487173
         },
         "windows": {
-          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1223.54/uBOLite_2026.1223.54.chromium.zip",
-          "sha256": "23786d6edc047dbb0705bfa23b1abaea564e0569baa8868599f858c35450ebb5",
-          "size": 9424973
+          "url": "https://github.com/uBlockOrigin/uBOL-home/releases/download/2027.101.1756/uBOLite_2027.101.1756.chromium.zip",
+          "sha256": "4d51aaff3d269e9ce8f09ca95e3415c66541c72f7571c24f35cae739b03a5e49",
+          "size": 9487173
         }
       },
       "permissions": [
@@ -130,20 +130,21 @@
       },
       "homepage": "https://github.com/Hendrizzzz/ghostify",
       "category": "privacy",
-      "version": "2.1.1",
+      "version": "2.3.0",
       "platforms": {
         "macos": {
-          "url": "https://github.com/Hendrizzzz/ghostify/releases/download/v2.1.1/ghostify-v2.1.1-chrome-web-store.zip",
-          "sha256": "527e9ca664f8af2231dc09b19a32b8e30ecbc7a79701726b322e42eda5d1e23c",
-          "size": 440247
+          "url": "https://github.com/Hendrizzzz/ghostify/releases/download/v2.3.0/ghostify-v2.3.0-chrome-web-store.zip",
+          "sha256": "3c9e2aafe7009f47ec26ec6694ceda28d82e9174b2310e69b208519f4a5b55db",
+          "size": 457696
         },
         "windows": {
-          "url": "https://github.com/Hendrizzzz/ghostify/releases/download/v2.1.1/ghostify-v2.1.1-chrome-web-store.zip",
-          "sha256": "527e9ca664f8af2231dc09b19a32b8e30ecbc7a79701726b322e42eda5d1e23c",
-          "size": 440247
+          "url": "https://github.com/Hendrizzzz/ghostify/releases/download/v2.3.0/ghostify-v2.3.0-chrome-web-store.zip",
+          "sha256": "3c9e2aafe7009f47ec26ec6694ceda28d82e9174b2310e69b208519f4a5b55db",
+          "size": 457696
         }
       },
       "permissions": [
+        "contextMenus",
         "declarativeNetRequest",
         "https://*.facebook.com/*",
         "https://*.instagram.com/*",
@@ -170,17 +171,17 @@
       },
       "homepage": "https://github.com/ghostery/ghostery-extension",
       "category": "blocking",
-      "version": "10.6.18",
+      "version": "10.6.19",
       "platforms": {
         "macos": {
-          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.18/ghostery-chromium-10.6.18.zip",
-          "sha256": "ddd2e91bdae2223b81a28e5b6fe4fb133ac5ff5d8dbd7984e6f2c794d9ce13a4",
-          "size": 8434050
+          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.19/ghostery-chromium-10.6.19.zip",
+          "sha256": "793f34e2f1ecdb87dde2fdeabee751abaff755dadd878558dcd78ba975f4db9c",
+          "size": 8795426
         },
         "windows": {
-          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.18/ghostery-chromium-10.6.18.zip",
-          "sha256": "ddd2e91bdae2223b81a28e5b6fe4fb133ac5ff5d8dbd7984e6f2c794d9ce13a4",
-          "size": 8434050
+          "url": "https://github.com/ghostery/ghostery-extension/releases/download/v10.6.19/ghostery-chromium-10.6.19.zip",
+          "sha256": "793f34e2f1ecdb87dde2fdeabee751abaff755dadd878558dcd78ba975f4db9c",
+          "size": 8795426
         }
       },
       "permissions": [
